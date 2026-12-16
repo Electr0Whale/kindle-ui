@@ -1,0 +1,8 @@
+/KindleUI-PW5*.zip
+/KindleUI-PW5/
+/fixtures/
+/diff/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
